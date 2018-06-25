@@ -8,4 +8,30 @@ The repository is the outcome of a software project aimed to automatically gener
 
 ## Getting Started
 
+These instructions will get you a copy of the project.
+
+### Prerequisites 
+
+* OpenCV
+
+### Installing
+
+* Get BGS modules from GitHub
+```
+$ git clone https://github.com/jorgesep/BGS.git
+```
+* Make a build directory from outside of BGS
+```
+$ cd BGS
+$ mkdir build
+$ cd build
+```
+* run cmake command.
+```
+$ cmake ..
+```
+* build modules
+```
+$ make
+```
 ## References
